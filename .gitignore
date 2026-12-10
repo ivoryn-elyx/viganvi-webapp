@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.venv/
+node_modules/
+.next/
+apps/mobile/.dart_tool/
