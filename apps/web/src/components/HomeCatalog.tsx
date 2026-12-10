@@ -133,7 +133,7 @@ export function HomeCatalog({
     <div className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 sm:py-8">
       <header className="mb-6 border-b border-stone-200 pb-5">
         <h1 className="text-2xl font-bold tracking-tight text-stone-900 sm:text-3xl">
-          Veg shop
+          Viganvi
         </h1>
         <p className="mt-1 text-sm text-stone-600">
           Fresh vegetables, cut vegetables, and batter delivered to your slot.

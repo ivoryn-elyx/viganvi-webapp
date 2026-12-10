@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Veg shop",
+  title: "Viganvi",
   description: "Fresh vegetables, cut vegetables, and batter.",
 };
 

@@ -38,7 +38,7 @@ export default function HomePage() {
       <Suspense
         fallback={
           <div className="mx-auto w-full max-w-5xl px-4 py-8 text-sm text-stone-500 sm:px-6">
-            Loading Veg shop catalog...
+            Loading Viganvi catalog...
           </div>
         }
       >
