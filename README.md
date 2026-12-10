@@ -9,3 +9,10 @@
 - Redis: `localhost:6379`
 
 Build tasks live in docs/tasks. Do one task at a time.
+
+## Local database
+
+```bash
+docker compose up -d
+docker compose ps
+```

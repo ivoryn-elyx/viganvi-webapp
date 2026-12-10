@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: vegshop
+      POSTGRES_USER: veg
+      POSTGRES_PASSWORD: veg
+    ports:
+      - "5432:5432"
+    volumes:
+      - veg_pg:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+volumes:
+  veg_pg:
