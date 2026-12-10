@@ -7,6 +7,7 @@ from sqlalchemy import inspect
 
 from app.config import get_cors_origins
 from app.database import SessionLocal, engine
+from app.routers.catalog import router as catalog_router
 from app.seed import seed_database
 
 
@@ -28,6 +29,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(catalog_router)
 
 
 @app.get("/health")
