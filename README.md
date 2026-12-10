@@ -28,3 +28,10 @@ uvicorn app.main:app --reload --port 8000
 ```
 
 On macOS or Linux the activate command is `source .venv/bin/activate`.
+
+## Website
+
+```bash
+cd apps/web
+npm run dev
+```
