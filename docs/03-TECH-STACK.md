@@ -41,12 +41,36 @@ DEV_STAFF_PASSWORD=change-me-staff
 NEXT_PUBLIC_API_URL=http://localhost:8000
 ```
 
+## One API
+
+Use one FastAPI app and one PostgreSQL database. The website and the phone app both call that same API. Do not split the shop into microservices, separate auth/catalog/order services, or extra databases.
+
+10,000 users still fits this shape. Growth means a larger task size or a second copy of the same API, not a rewrite.
+
+Inside `apps/api/app/`, keep one file per area once the routes exist:
+
+```
+apps/api/app/
+  main.py
+  models/
+  routers/
+    catalog.py
+    auth.py
+    cart.py
+    addresses.py
+    orders.py
+    payments.py
+    staff.py
+```
+
+A notification sender may run later as a second process from this same code. It is not a separate service with its own database.
+
 ## Repo folders
 
 ```
-apps/api/         Python FastAPI
+apps/api/         Python FastAPI, the only API
 apps/web/         Next.js website and staff desk
-apps/mobile/      Flutter, created in task 16
+apps/mobile/      Flutter, created in task 12
 docs/             These instruction files
 docker-compose.yml
 .env.example

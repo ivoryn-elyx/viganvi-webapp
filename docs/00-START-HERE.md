@@ -9,8 +9,8 @@ Do not build this shop inside the Avaya Terraform folders. Copy this `docs` fold
 1. Install these programs, then restart the terminal:
    - Git
    - Docker Desktop
-   - Python 3.15
-   - Node.js 26
+   - Python 3.12
+   - Node.js 26 LTS
 2. Clone your empty GitHub repo.
 3. Copy this whole folder into the repo so the files live at `docs/`.
 4. Commit and push.
@@ -21,7 +21,7 @@ git commit -m "Add the build instructions for version 1"
 git push
 ```
 
-5. Open that repo in the coding AI. Paste the whole file `docs/01-PASTE-THIS-TO-THE-CODING-AI.md`, then add one line: `Do task 01 only.`
+5. Open that repo in the coding AI. Paste the whole file `docs/01-PASTE-THIS-TO-THE-CODING-AI.md`, then add one line: `Do task 01 only.` That prompt tells the AI to follow `docs/08-BEST-PRACTICES.md` on every task.
 6. When the AI finishes, run the checks written at the bottom of that task file yourself. If a check fails, paste the error back to the AI and say `Fix task 01 only.`
 7. Commit and push.
 8. Repeat with task 02, then 03, and so on. Never give the AI two task files at once.

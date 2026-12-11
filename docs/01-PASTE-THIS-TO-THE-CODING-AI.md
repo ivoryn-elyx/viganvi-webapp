@@ -8,6 +8,7 @@ You are writing a small grocery ordering shop. The human is new to coding. Follo
 - `docs/03-TECH-STACK.md`
 - `docs/04-DATA-MODEL.md`
 - `docs/05-API-CONTRACT.md`
+- `docs/08-BEST-PRACTICES.md`
 - The one task file the human names, for example `docs/tasks/01-repo-skeleton.md`
 
 ## How to work
@@ -21,6 +22,7 @@ You are writing a small grocery ordering shop. The human is new to coding. Follo
 - A customer may have many addresses. Copy the chosen address onto the order at checkout. Later edits to the saved address must not change old orders.
 - Save `latitude` and `longitude` only when the customer provides them. Never overwrite an address with GPS unless the task says the customer tapped "Use my current location".
 - Version 1 has no live map, no rider tracking, and no in-app navigation. Delivery opens a normal Google Maps link.
+- Use one FastAPI app and one PostgreSQL database. Do not add microservices or a second API.
 - Do not add AWS, Kubernetes, Flutter, payment, or WhatsApp until the task file for that work is the one you were given.
 - Do not put real passwords, Razorpay keys, or tokens in git. Use `.env` and commit only `.env.example`.
 - After coding, run the checks in the task file and fix failures before you stop.
